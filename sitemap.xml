@@ -6,207 +6,61 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 
-  <!-- ========================================= -->
-  <!-- YOUSSEF MUHAMMED ELTAYEL - SEO SITEMAP    -->
-  <!-- Main Domain: GitHub Pages                 -->
-  <!-- Languages: English + Arabic               -->
-  <!-- ========================================= -->
-
-
-  <!-- ========================================= -->
-  <!-- ENGLISH HOMEPAGE                          -->
-  <!-- ========================================= -->
-
+  <!-- English Homepage -->
   <url>
     <loc>https://yousef-rgb.github.io/jou/</loc>
-
     <lastmod>2026-11-01</lastmod>
 
-    <!-- International SEO -->
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="https://yousef-rgb.github.io/jou/"
-    />
-
-    <xhtml:link
-      rel="alternate"
-      hreflang="ar"
-      href="https://yousef-rgb.github.io/jou/ar/"
-    />
-
-    <xhtml:link
-      rel="alternate"
-      hreflang="x-default"
-      href="https://yousef-rgb.github.io/jou/"
-    />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yousef-rgb.github.io/jou/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yousef-rgb.github.io/jou/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yousef-rgb.github.io/jou/"/>
 
     <!-- Graphic Design Portfolio Images -->
 
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_01.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_02.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_03.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_04.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_05.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_06.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_07.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_08.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_09.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_10.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_11.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_12.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_13.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_14.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_15.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_16.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_17.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_18.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_19.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_20.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_21.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_22.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_23.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_24.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_25.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_26.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_27.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_28.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_29.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_30.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_31.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_32.webp</image:loc>
-    </image:image>
-
-    <image:image>
-      <image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_33.webp</image:loc>
-    </image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_01.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_02.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_03.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_04.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_05.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_06.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_07.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_08.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_09.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_10.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_11.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_12.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_13.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_14.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_15.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_16.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_17.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_18.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_19.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_20.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_21.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_22.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_23.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_24.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_25.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_26.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_27.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_28.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_29.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_30.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_31.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_32.webp</image:loc></image:image>
+    <image:image><image:loc>https://yousef-rgb.github.io/jou/assets/graphic-design/graphic_design_made_by_youssef_muhammed_eltayel_33.webp</image:loc></image:image>
 
   </url>
 
-
-  <!-- ========================================= -->
-  <!-- ARABIC HOMEPAGE                           -->
-  <!-- ========================================= -->
-
+  <!-- Arabic Homepage -->
   <url>
-
     <loc>https://yousef-rgb.github.io/jou/ar/</loc>
-
     <lastmod>2026-11-01</lastmod>
 
-    <!-- International SEO -->
-
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="https://yousef-rgb.github.io/jou/"
-    />
-
-    <xhtml:link
-      rel="alternate"
-      hreflang="ar"
-      href="https://yousef-rgb.github.io/jou/ar/"
-    />
-
-    <xhtml:link
-      rel="alternate"
-      hreflang="x-default"
-      href="https://yousef-rgb.github.io/jou/"
-    />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yousef-rgb.github.io/jou/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yousef-rgb.github.io/jou/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yousef-rgb.github.io/jou/"/>
 
   </url>
 
