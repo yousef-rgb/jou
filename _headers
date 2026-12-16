@@ -16,8 +16,6 @@
   Cache-Control: public, max-age=2592000
 /assets/certificates/*
   Cache-Control: public, max-age=2592000
-/assets/conferences/*
-  Cache-Control: public, max-age=2592000
 /assets/documents/*
   Cache-Control: public, max-age=2592000
 /assets/profile/*
