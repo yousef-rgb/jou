@@ -1,0 +1,34 @@
+/* Motion and polish layer on top of style-day2.css. Remove this file and enhance-v1.js to undo. */
+
+/* Arabic Ruqaa headings were clipped by the reveal mask */
+html[lang=ar] .rv-mask{padding-block:.38em;margin-block:-.38em}
+html[lang=ar] :not(.is-in)>.rv-mask>span{transform:translate3d(0,160%,0)}
+
+/* Cards: a warm light that follows the pointer */
+@media (hover:hover){
+  .card,.vcard{background-image:radial-gradient(360px circle at var(--mx,-999px) var(--my,-999px),rgb(var(--accent)/.13),transparent 65%)}
+}
+
+/* Navigation: one underline that glides between sections */
+header nav{position:relative}
+header nav.has-glider .nav-link:after{display:none}
+.nav-glider{position:absolute;bottom:0;left:0;height:2px;width:0;border-radius:2px;background:rgb(var(--accent));pointer-events:none;transition:translate .5s var(--ease),width .5s var(--ease),opacity .3s}
+
+/* Hero recedes as you leave it (browsers with scroll-driven animations) */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .hero>:not(.hero-bg):not(.hero-glow):not(.sparkles){animation:hero-leave linear both;animation-timeline:view();animation-range:exit 0% exit 85%}
+    .hero-bg,.hero-glow{animation:hero-depth linear both;animation-timeline:view();animation-range:exit}
+    .m-item{animation:tile-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  }
+}
+@keyframes hero-leave{to{opacity:.15;translate:0 -48px;scale:.97}}
+@keyframes hero-depth{to{translate:0 120px}}
+@keyframes tile-in{from{scale:.9}to{scale:1}}
+
+/* View transitions: filtering and opening images */
+::view-transition-group(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+html.vt-run .rv,html.vt-run .rv-img>img{opacity:1!important;transform:none!important;transition:none!important}
+html.vt-run .rv-img:after{display:none}
+.overlay[data-vt],.overlay[data-vt] .panel,.overlay[data-vt] .lb-img{animation:none!important;transition:none!important}
