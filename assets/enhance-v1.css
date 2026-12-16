@@ -32,3 +32,35 @@ header nav.has-glider .nav-link:after{display:none}
 html.vt-run .rv,html.vt-run .rv-img>img{opacity:1!important;transform:none!important;transition:none!important}
 html.vt-run .rv-img:after{display:none}
 .overlay[data-vt],.overlay[data-vt] .panel,.overlay[data-vt] .lb-img{animation:none!important;transition:none!important}
+
+/* Forked Learn: its own pixel world inside the site's card */
+@font-face{font-family:FLArray;src:url(forked-learn/Array-Bold.woff2) format("woff2");font-display:swap}
+html[lang] .pcard-fl .pcard-title{font-family:FLArray,var(--font-display);letter-spacing:.01em}
+.pcard-fl:hover{border-color:#015fff}
+.fl-visit{justify-self:start;background:#015fff;color:#fff;position:relative;z-index:3}
+.pcard-media.fl-scene{background:linear-gradient(#0a0d13 55%,#012898);container-type:size}
+.fl-scene>*{position:absolute;display:block}
+.fl-scene img{image-rendering:pixelated;height:auto}
+.fl-stars{inset:0 0 30%;background:radial-gradient(circle,#8cb6ff 1px,transparent 1.6px) 0 0/53px 47px,radial-gradient(circle,#f1f5fd 1px,transparent 1.6px) 23px 19px/89px 71px;animation:fl-twinkle 2.4s steps(3) infinite alternate}
+.fl-cloud{width:6px;height:6px;background:#f1f5fd;opacity:.5;box-shadow:6px 0 #f1f5fd,12px 0 #f1f5fd,18px 0 #f1f5fd,24px 0 #f1f5fd,6px -6px #f1f5fd,12px -6px #f1f5fd,12px -12px #f1f5fd,18px -6px #f1f5fd,30px 0 #8cb6ff;left:-48px;top:34%;animation:fl-drift 22s steps(160) infinite}
+.fl-cloud.b{top:58%;opacity:.25;animation-duration:31s;animation-delay:-17s}
+.pcard-media>img.fl-logo,.fl-logo{width:28%;left:52%;top:21%}
+.fl-island{width:min(42%,70cqh);left:14%;bottom:12%;animation:fl-bob 3.2s steps(6) infinite alternate}
+.fl-mascot{width:min(24%,44cqh);right:13%;bottom:9%;animation:fl-bob 1.6s steps(2) infinite alternate}
+.fl-item{width:8%;animation:fl-bob 2.2s steps(4) infinite alternate}
+.fl-code{left:6%;top:36%}
+.fl-star{right:36%;top:42%;width:6.5%;animation-delay:-.9s}
+.fl-trophy{right:7%;top:30%;animation-delay:-1.5s}
+.fl-ground{left:0;right:0;bottom:0;height:9%;background:linear-gradient(#35c24a 0 28%,#1f7a32 28% 46%,transparent 46%),repeating-linear-gradient(90deg,#7a4320 0 12px,#8f5228 12px 24px)}
+.fl-hud{left:50%;bottom:1.5%;translate:-50% 0;display:flex;align-items:center;gap:8px;padding:6px 10px;background:#0a0d13;border:3px solid #f1f5fd;color:#f1f5fd;font:700 12px/1 FLArray,monospace;white-space:nowrap}
+.fl-hud i{width:80px;height:10px;background:linear-gradient(#015fff,#015fff) 0 0/0 100% no-repeat #232b3d;animation:fl-xp 4s steps(10) infinite}
+.fl-hud em{font-style:normal;color:#ffd23f;animation:fl-pop 4s steps(1) infinite}
+.pcard-fl:hover .fl-mascot{animation:fl-jump .5s steps(4) 2}
+@keyframes fl-bob{to{transform:translateY(-10px)}}
+@keyframes fl-jump{50%{transform:translateY(-22px)}}
+@keyframes fl-drift{to{left:105%}}
+@keyframes fl-twinkle{from{opacity:.25}to{opacity:.8}}
+@keyframes fl-xp{75%,100%{background-size:100% 100%}}
+@keyframes fl-pop{0%{opacity:0}75%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fl-scene *{animation:none!important}.fl-cloud{left:20%}}
+@container (max-width:520px){.fl-hud{padding:3px 6px;border-width:2px;font-size:9px}.fl-hud i{width:56px;height:6px}}
