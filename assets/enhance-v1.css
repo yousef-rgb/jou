@@ -38,29 +38,35 @@ html.vt-run .rv-img:after{display:none}
 html[lang] .pcard-fl .pcard-title{font-family:FLArray,var(--font-display);letter-spacing:.01em}
 .pcard-fl:hover{border-color:#015fff}
 .fl-visit{justify-self:start;background:#015fff;color:#fff;position:relative;z-index:3}
-.pcard-media.fl-scene{background:linear-gradient(#0a0d13 55%,#012898);container-type:size}
+.pcard-media.fl-scene{background:linear-gradient(#070a10,#0a0d13 35%,#012898 80%,#015fff);container-type:size}
 .fl-scene>*{position:absolute;display:block}
 .fl-scene img{image-rendering:pixelated;height:auto}
-.fl-stars{inset:0 0 30%;background:radial-gradient(circle,#8cb6ff 1px,transparent 1.6px) 0 0/53px 47px,radial-gradient(circle,#f1f5fd 1px,transparent 1.6px) 23px 19px/89px 71px;animation:fl-twinkle 2.4s steps(3) infinite alternate}
-.fl-cloud{width:6px;height:6px;background:#f1f5fd;opacity:.5;box-shadow:6px 0 #f1f5fd,12px 0 #f1f5fd,18px 0 #f1f5fd,24px 0 #f1f5fd,6px -6px #f1f5fd,12px -6px #f1f5fd,12px -12px #f1f5fd,18px -6px #f1f5fd,30px 0 #8cb6ff;left:-48px;top:34%;animation:fl-drift 22s steps(160) infinite}
-.fl-cloud.b{top:58%;opacity:.25;animation-duration:31s;animation-delay:-17s}
-.pcard-media>img.fl-logo,.fl-logo{width:28%;left:52%;top:21%}
-.fl-island{width:min(42%,70cqh);left:14%;bottom:12%;animation:fl-bob 3.2s steps(6) infinite alternate}
-.fl-mascot{width:min(24%,44cqh);right:13%;bottom:9%;animation:fl-bob 1.6s steps(2) infinite alternate}
-.fl-item{width:8%;animation:fl-bob 2.2s steps(4) infinite alternate}
-.fl-code{left:6%;top:36%}
-.fl-star{right:36%;top:42%;width:6.5%;animation-delay:-.9s}
-.fl-trophy{right:7%;top:30%;animation-delay:-1.5s}
-.fl-ground{left:0;right:0;bottom:0;height:9%;background:linear-gradient(#35c24a 0 28%,#1f7a32 28% 46%,transparent 46%),repeating-linear-gradient(90deg,#7a4320 0 12px,#8f5228 12px 24px)}
-.fl-hud{left:50%;bottom:1.5%;translate:-50% 0;display:flex;align-items:center;gap:8px;padding:6px 10px;background:#0a0d13;border:3px solid #f1f5fd;color:#f1f5fd;font:700 12px/1 FLArray,monospace;white-space:nowrap}
-.fl-hud i{width:80px;height:10px;background:linear-gradient(#015fff,#015fff) 0 0/0 100% no-repeat #232b3d;animation:fl-xp 4s steps(10) infinite}
-.fl-hud em{font-style:normal;color:#ffd23f;animation:fl-pop 4s steps(1) infinite}
-.pcard-fl:hover .fl-mascot{animation:fl-jump .5s steps(4) 2}
+.fl-stars{inset:0 0 40%;background:radial-gradient(circle,#8cb6ff 1px,transparent 1.6px) 0 0/53px 47px,radial-gradient(circle,#f1f5fd 1px,transparent 1.6px) 23px 19px/89px 71px;animation:fl-twinkle 2.4s steps(3) infinite alternate}
+.fl-moon{width:9cqh;height:9cqh;left:30%;top:12%;background:#f1f5fd;box-shadow:0 0 40px 8px #8cb6ff44;clip-path:polygon(30% 0,70% 0,70% 10%,90% 10%,90% 30%,100% 30%,100% 70%,90% 70%,90% 90%,70% 90%,70% 100%,30% 100%,30% 90%,10% 90%,10% 70%,0 70%,0 30%,10% 30%,10% 10%,30% 10%)}
+.fl-hills{left:0;right:0;bottom:0}
+.fl-hills.far{height:36%;background:#0b1f66;clip-path:polygon(0 60%,6% 60%,6% 42%,12% 42%,12% 24%,19% 24%,19% 46%,27% 46%,27% 66%,38% 66%,38% 38%,45% 38%,45% 18%,52% 18%,52% 40%,60% 40%,60% 60%,72% 60%,72% 30%,80% 30%,80% 10%,87% 10%,87% 34%,94% 34%,94% 52%,100% 52%,100% 100%,0 100%)}
+.fl-hills.near{height:19%;background:#08123d;clip-path:polygon(0 30%,8% 30%,8% 55%,18% 55%,18% 75%,30% 75%,30% 45%,37% 45%,37% 20%,46% 20%,46% 55%,58% 55%,58% 72%,70% 72%,70% 40%,82% 40%,82% 60%,91% 60%,91% 25%,100% 25%,100% 100%,0 100%)}
+.fl-island{width:min(25%,62cqh);left:3%;bottom:13%;animation:fl-bob 3.2s steps(6) infinite alternate}
+.fl-plat{width:17%;height:9%;background:linear-gradient(#35c24a 0 26%,#1f7a32 26% 42%,transparent 42%),repeating-linear-gradient(90deg,#7a4320 0 10px,#8f5228 10px 20px);box-shadow:0 0 0 3px #05070c}
+.fl-plat.p1{left:31%;bottom:14%}
+.fl-plat.p2{left:52%;bottom:27%}
+.fl-plat.p3{left:74%;bottom:40%}
+.fl-plat span{position:absolute;left:50%;top:calc(100% + 8px);translate:-50% 0;padding:5px 9px;background:#0a0d13;border:2px solid #8cb6ff;color:#f1f5fd;font:700 clamp(9px,2.4cqw,15px)/1 FLArray,monospace;white-space:nowrap}
+.fl-scene .fl-plat>img.fl-got{position:absolute;width:22%;left:72%;bottom:150%;opacity:0;animation:9s steps(4) infinite}
+.fl-scene .fl-plat.p1>img.fl-got{animation-name:fl-got1}.fl-scene .fl-plat.p2>img.fl-got{animation-name:fl-got2}.fl-scene .fl-plat.p3>img.fl-got{display:none}
+.fl-mascot{width:min(11%,26cqh);left:34%;bottom:23%;z-index:2;animation:fl-run 9s linear infinite}
+.fl-trophy{width:min(7%,17cqh);left:85%;bottom:49%;animation:fl-win 9s steps(3) infinite}
+.fl-hud{right:3%;bottom:4%;display:flex;align-items:center;gap:8px;padding:6px 10px;background:#0a0d13;border:3px solid #f1f5fd;color:#f1f5fd;font:700 12px/1 FLArray,monospace}
+.fl-bar{width:clamp(48px,12cqw,130px);height:10px;background:linear-gradient(#ffd23f,#ffd23f) 0 0/100% 100% no-repeat #232b3d;animation:fl-xp 9s steps(1) infinite}
+.fl-up{left:74%;top:8%;color:#ffd23f;font:700 clamp(12px,3.6cqw,26px)/1 FLArray,monospace;font-style:normal;white-space:nowrap;text-shadow:3px 3px 0 #05070c;opacity:0;animation:fl-up 9s steps(1) infinite}
+.pcard-fl:hover .fl-trophy{filter:drop-shadow(0 0 14px #ffd23f)}
 @keyframes fl-bob{to{transform:translateY(-10px)}}
-@keyframes fl-jump{50%{transform:translateY(-22px)}}
-@keyframes fl-drift{to{left:105%}}
 @keyframes fl-twinkle{from{opacity:.25}to{opacity:.8}}
-@keyframes fl-xp{75%,100%{background-size:100% 100%}}
-@keyframes fl-pop{0%{opacity:0}75%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.fl-scene *{animation:none!important}.fl-cloud{left:20%}}
-@container (max-width:520px){.fl-hud{padding:3px 6px;border-width:2px;font-size:9px}.fl-hud i{width:56px;height:6px}}
+@keyframes fl-run{0%,14%{left:34%;bottom:23%}20%{left:45%;bottom:49%}26%,42%{left:55%;bottom:36%}48%{left:66%;bottom:62%}54%,92%{left:75%;bottom:49%;opacity:1}96%{left:75%;bottom:49%;opacity:0}97%{left:34%;bottom:23%;opacity:0}100%{left:34%;bottom:23%;opacity:1}}
+@keyframes fl-got1{0%,24%{opacity:0;transform:translateY(12px)}30%,94%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes fl-got2{0%,52%{opacity:0;transform:translateY(12px)}58%,94%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes fl-win{0%,54%,70%,100%{transform:none}58%,66%{transform:translateY(-16px)}}
+@keyframes fl-xp{0%{background-size:8% 100%}26%{background-size:40% 100%}54%{background-size:100% 100%}96%{background-size:8% 100%}}
+@keyframes fl-up{0%{opacity:0}56%{opacity:1}64%{opacity:0}68%{opacity:1}92%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.fl-scene *{animation:none!important}.fl-mascot{left:75%;bottom:49%}.fl-scene .fl-plat>img.fl-got{opacity:1}}
+@container (max-width:520px){.fl-hud{padding:3px 6px;border-width:2px;font-size:9px}.fl-bar{height:6px}.fl-plat span{top:calc(100% + 4px);padding:3px 4px;border-width:1px}}
