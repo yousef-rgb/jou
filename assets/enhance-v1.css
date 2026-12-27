@@ -114,7 +114,7 @@ html[lang] .pcard-fl .pcard-title{font-family:FLArray,var(--font-display);letter
 .pcard-dt .dt-logo{display:block;height:clamp(3rem,4.4vw,4.1rem);width:auto;max-width:100%}
 .dt-logo.dt-on-light,html[data-theme=day] .dt-logo.dt-on-dark{display:none!important}
 html[data-theme=day] .dt-logo.dt-on-light{display:block!important}
-.dt-code{justify-self:start;position:relative;z-index:3;color:#fff;background:linear-gradient(100deg,#2b4be0,#6d34df 45%,#d62669)}
+.dt-visit{justify-self:start;position:relative;z-index:3;color:#fff;background:linear-gradient(100deg,#2b4be0,#6d34df 45%,#d62669)}
 @keyframes dt-drift{to{transform:translate3d(-3%,3%,0)}}
 @keyframes dt-float{to{translate:0 -5cqh}}
 @keyframes dt-spin{to{rotate:360deg}}
